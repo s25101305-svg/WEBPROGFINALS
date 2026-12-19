@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact | Gao Ming-Jie</title>
+<title>About | Gao Ming-Jie</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -20,9 +20,9 @@
   </a>
   <nav aria-label="Main">
     <a href="index.html">Home</a>
-    <a href="about.html">About</a>
+    <a href="about.html" class="active">About</a>
     <a href="projects.html">Projects</a>
-    <a href="contact.html" class="active">Contact</a>
+    <a href="contact.html">Contact</a>
     <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
       <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -31,27 +31,51 @@
 </header>
 
 <main class="inner">
-  <section class="block" id="contact">
-    <p class="eyebrow">Get in touch</p>
-    <h2>Contact</h2>
-    <p class="lead">Have a suggestion or recommendation? Send me a message.</p>
-    <div class="contact">
-      <form id="contact-form" data-email="s25101305@stu.edu.tw">
-        <label for="contact-name">Your name</label>
-        <input id="contact-name" type="text" name="name" required autocomplete="name">
-        <label for="contact-email">Your email</label>
-        <input id="contact-email" type="email" name="email" required autocomplete="email">
-        <label for="contact-message">Message</label>
-        <textarea id="contact-message" name="message" required></textarea>
-        <button class="btn" type="submit">Send message</button>
-        <p id="form-status" role="status" aria-live="polite"></p>
-      </form>
-      <div class="links">
-        <a href="mailto:s25101305@stu.edu.tw">Email <small>s25101305@stu.edu.tw</small></a>
-        <a href="https://github.com/s25101305-svg" target="_blank" rel="noopener">GitHub <small>@s25101305-svg</small></a>
-        <a href="https://instagram.com/pjodnlg_" target="_blank" rel="noopener">Instagram <small>pjodnlg_</small></a>
-        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook, open in a new tab">Facebook <small>@Japi Galindo</small></a>
+  <section class="block" id="about">
+    <p class="eyebrow">Who I am</p>
+    <h2>About me</h2>
+    <div class="about">
+      <div>
+        <p>Hello, my name is Japi Galindo and my Chinese name is Gao Ming-Jie.</p>
+        <p>I'm from the Philippines and I'm living in Kaohsiung, Taiwan right now.</p>
+        <p>I made this website for our finals project in Web Programming.</p>
       </div>
+      <aside class="panel">
+        <h3>Things I use to make this website</h3>
+        <div class="chips">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+        </div>
+        <ul>
+          <li>Made by me</li>
+          <li>Design Idea by me</li>
+          <li>Used Claude AI and ChatGPT to assist me on making this website</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="ai-reflection">
+    <p class="eyebrow">Process &amp; Accountability</p>
+    <h2>AI Usage Reflection Journal</h2>
+    <div class="panel">
+
+      <h3>1. Introduction</h3>
+      <p>During the development of my personal portfolio website, I used Claude AI and ChatGPT as learning and development assistants. These tools helped me plan the website structure, improve its visual design, understand the project requirements, and identify areas that needed improvement. I used AI as a guide to support my work, while making sure I understood the purpose and structure of my website.</p>
+
+      <h3>2. AI Usage Records</h3>
+      <ul>
+        <li><strong>Entry 1 &mdash; Website Structure and Organization (Claude AI):</strong> Planned the website structure including the Home, About, Projects, and Contact sections. Claude provided suggestions for organizing the sections, which I used as a foundation for developing a clearer plan for the site and its content.</li>
+        <li><strong>Entry 2 &mdash; Website Design and Appearance (Claude AI):</strong> Improved the overall design, layout, styling, and visual presentation. I applied Claude's design guidance while developing the site and reviewed the resulting appearance to achieve a more organized portfolio.</li>
+        <li><strong>Entry 3 &mdash; Understanding the Final Project Requirements (ChatGPT):</strong> Asked <em>&ldquo;Does my website meet the requirements?&rdquo;</em> and compared ChatGPT's feedback against the professor's Final Project Guide PDF. Through this, I learned that the assignment required four separate HTML pages rather than placing everything on one page.</li>
+        <li><strong>Entry 4 &mdash; Website Evaluation and Improvements (ChatGPT):</strong> Asked <em>&ldquo;Can you check my new website based on the PDF?&rdquo;</em> to review the updated site, separate pages, and navigation. I used the feedback to identify remaining requirements that needed attention before submission.</li>
+      </ul>
+
+      <h3>3. Reflection and Learning</h3>
+      <p>Using Claude AI and ChatGPT helped me throughout the development of my personal portfolio website. Claude helped me plan the website structure and design, while ChatGPT helped me understand the professor's requirements and evaluate my completed work. Through this experience, I learned that creating a website is not only about making it visually attractive—it also requires proper HTML structure, organized files, working navigation, responsive design, and accessibility.</p>
+      <p>I also learned that AI suggestions should be reviewed instead of being accepted automatically. I need to understand my own HTML, CSS, and JavaScript because I may be asked to explain and modify my code during the oral examination.</p>
+
+      <h3>4. Conclusion</h3>
+      <p>Overall, AI tools were helpful during my final project, providing guidance that helped me plan, develop, and improve my portfolio website. However, AI is a tool to assist my learning, not a replacement for my own effort and understanding. I am responsible for the final website—AI helped me develop my project, but understanding my own work is my responsibility.</p>
     </div>
   </section>
 </main>
