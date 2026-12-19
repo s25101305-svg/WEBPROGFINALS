@@ -34,20 +34,23 @@
   <section class="block" id="contact">
     <p class="eyebrow">Get in touch</p>
     <h2>Contact</h2>
-    <p class="lead">Have a suggestion or recommendations? Send me a message</p>
+    <p class="lead">Have a suggestion or recommendation? Send me a message.</p>
     <div class="contact">
       <form id="contact-form" data-email="s25101305@stu.edu.tw">
-        <label>Your name <input type="text" name="name" required autocomplete="name"></label>
-        <label>Your email <input type="email" name="email" required autocomplete="email"></label>
-        <label>Message <textarea name="message" required></textarea></label>
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" type="text" name="name" required autocomplete="name">
+        <label for="contact-email">Your email</label>
+        <input id="contact-email" type="email" name="email" required autocomplete="email">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" required></textarea>
         <button class="btn" type="submit">Send message</button>
-        <p id="form-status" role="status"></p>
+        <p id="form-status" role="status" aria-live="polite"></p>
       </form>
       <div class="links">
         <a href="mailto:s25101305@stu.edu.tw">Email <small>s25101305@stu.edu.tw</small></a>
         <a href="https://github.com/s25101305-svg" target="_blank" rel="noopener">GitHub <small>@s25101305-svg</small></a>
         <a href="https://instagram.com/pjodnlg_" target="_blank" rel="noopener">Instagram <small>pjodnlg_</small></a>
-        <a href="https://facebook.com/retardedphilip/" target="_blank" rel="noopener">Facebook <small>@Japi Galindo</small></a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook, open in a new tab">Facebook <small>@Japi Galindo</small></a>
       </div>
     </div>
   </section>
@@ -55,6 +58,6 @@
 
 <footer>© 2026 Gao Ming-Jie · Shu-Te University</footer>
 <button id="to-top" type="button" aria-label="Back to top">&uarr;</button>
-<script src=script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
